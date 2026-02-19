@@ -1,16 +1,45 @@
-# React + Vite
+📋 Cadastro de Usuários
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este projeto é uma aplicação desenvolvida em React + Vite com o objetivo de praticar conceitos fundamentais de criação de interfaces e componentização.
 
-Currently, two official plugins are available:
+A aplicação simula um sistema de cadastro de usuários, contendo:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Formulário com campos para nome, idade e e-mail
 
-## React Compiler
+Listagem de usuários em formato de cards
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Estilização moderna utilizando CSS/SCSS
 
-## Expanding the ESLint configuration
+Organização de pastas seguindo boas práticas do React
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+⚠️ Observação:
+No momento o projeto possui apenas finalidade visual (front-end estático).
+As funcionalidades de cadastro, manipulação de estado e integração com back-end ainda serão implementadas.
+
+🚀 Tecnologias utilizadas
+
+React
+
+Vite
+
+JavaScript
+
+HTML
+
+CSS / SCSS
+
+🎯 Objetivo
+
+Este projeto foi desenvolvido com fins de estudo, para praticar:
+
+Estruturação de projetos React
+
+Criação de componentes
+
+Estilização de interfaces
+
+Renderização de listas com map()
+
+📌 Status do projeto
+
+🛠️ Em desenvolvimento — melhorias e funcionalidades serão adicionadas futuramente.
